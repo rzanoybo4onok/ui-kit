@@ -1,0 +1,56 @@
+<div class="min-h-screen bg-[#1E1E1E] flex flex-col items-center justify-center p-6 font-sans">
+    <div class="w-full max-w-[780px]">
+   
+      <p class="mb-2 text-xs text-neutral-400">Frame 1</p>
+  
+      <div class="w-full bg-white px-12 py-10 text-[#111111]">
+        <div class="grid grid-cols-1 gap-12 sm:grid-cols-[260px_1fr]">
+  
+         
+          <div class="flex flex-col justify-between gap-12">
+            <div>
+              <p class="mb-2 text-[17px] font-semibold leading-tight">Шрифты:</p>
+              <h1 class="text-[34px] font-semibold leading-tight tracking-tight">Заголовок1</h1>
+              <h2 class="mt-2 text-[22px] font-normal leading-snug text-[#1A1A1A]">Подзаголовки</h2>
+              <p class="mt-1.5 text-[16px] font-light text-[#2A2A2A]">Основной текст</p>
+            </div>
+  
+            <div>
+              <p class="mb-4 text-[17px] font-semibold">цвета:</p>
+     
+              <div class="flex h-[115px] w-[265px]">
+                <div class="w-[46px] bg-[#98C4D1]"></div>
+                <div class="w-[34px] bg-[#C7E8F3]"></div>
+                <div class="w-[38px] bg-[#5E8C9A]"></div>
+                <div class="w-[34px] bg-[#DAF3FA]"></div>
+                <div class="flex-1 bg-[#161D1E]"></div>
+              </div>
+            </div>
+          </div>
+  
+          <div class="flex flex-col items-center sm:pt-1">
+            <p class="mb-7 text-[17px] font-semibold">Кнопки:</p>
+  
+            <div class="flex flex-col items-center gap-6">
+       
+              <button class="rounded-[15px] border border-black/5 bg-[#B6EAF4]/20 px-7 py-3 text-[21px] font-normal text-black shadow-[0_4px_10px_rgba(0,0,0,0.16)] backdrop-blur-md transition duration-200 hover:bg-[#5E8C9A]/45">
+                Зарегистрироваться
+              </button>
+  
+              <button
+                onclick="this.dataset.added = this.dataset.added === 'true' ? 'false' : 'true'; this.textContent = this.dataset.added === 'true' ? 'В корзине' : 'Добавить в корзину'; this.classList.toggle('bg-[#284B52]'); this.classList.toggle('text-white'); this.classList.toggle('bg-[#B6EAF4]/20'); this.classList.toggle('text-black'); this.classList.toggle('hover:bg-[#5E8C9A]/45');"
+                class="rounded-[15px] border border-black/5 bg-[#B6EAF4]/20 px-7 py-3 text-[21px] font-normal text-black shadow-[0_4px_10px_rgba(0,0,0,0.16)] backdrop-blur-md transition duration-200 hover:bg-[#5E8C9A]/45"
+              >
+                Добавить в корзину
+              </button>
+  
+              <button class="rounded-[15px] border border-black/5 bg-[#B6EAF4]/20 px-7 py-3 text-[21px] font-normal text-black shadow-[0_4px_10px_rgba(0,0,0,0.16)] backdrop-blur-md transition duration-200 hover:bg-[#98C4D1]/40">
+                Оставить отзыв
+              </button>
+            </div>
+          </div>
+  
+        </div>
+      </div>
+    </div>
+  </div>
